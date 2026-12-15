@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SASKE BOT Dashboard</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    background:
+      radial-gradient(circle at top, #102b55, #050711 65%);
+    color: white;
+    font-family: Arial, sans-serif;
+    padding: 22px;
+}
+
+.container {
+    max-width: 450px;
+    margin: auto;
+}
+
+.header {
+    text-align: center;
+    padding: 30px 10px;
+}
+
+.header h1 {
+    color: #35baff;
+    font-size: 34px;
+    text-shadow: 0 0 15px #008cff;
+}
+
+.header p {
+    color: #9ecfff;
+    margin-top: 10px;
+}
+
+.card {
+    background: rgba(10, 24, 48, 0.9);
+    border: 1px solid #168cff;
+    border-radius: 16px;
+    padding: 20px;
+    margin: 16px 0;
+    box-shadow: 0 0 15px #003d8060;
+}
+
+.card h2 {
+    color: #54baff;
+    margin-bottom: 14px;
+}
+
+.status {
+    color: #ffca55;
+    font-weight: bold;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 12px;
+    border: 1px solid #38aaff;
+    border-radius: 10px;
+    background: #071a35;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+button:active {
+    background: #07569b;
+}
+
+.contact {
+    text-align: center;
+    color: #7ecaff;
+    padding: 20px;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+
+    <div class="header">
+        <h1>👑 SASKE BOT</h1>
+        <p>POWERED BY SASKE</p>
+        <p>WhatsApp Automation Dashboard</p>
+    </div>
+
+    <div class="card">
+        <h2>Connection Status</h2>
+        <p>Status: <span class="status">NOT CONNECTED</span></p>
+        <p style="margin-top:10px">Version: 1.0.0</p>
+    </div>
+
+    <div class="card">
+        <h2>Bot Controls</h2>
+        <button onclick="alert('Connect your bot server first')">
+            ▶ START BOT
+        </button>
+        <button onclick="alert('Connect your bot server first')">
+            ■ STOP BOT
+        </button>
+    </div>
+
+    <div class="card">
+        <h2>Bot Features</h2>
+        <p>✓ WhatsApp Pairing</p>
+        <p>✓ Password Protected Commands</p>
+        <p>✓ Group Announcements</p>
+        <p>✓ Bot Status</p>
+    </div>
+
+    <div class="contact">
+        <p>Contact: 97056018034</p>
+        <p>Made with ❤️ by Saske</p>
+        <p>SASKE BOT © 2026</p>
+    </div>
+
+</div>
+</body>
+</html>
